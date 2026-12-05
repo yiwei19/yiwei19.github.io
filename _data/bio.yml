@@ -27,11 +27,11 @@ links:
 bio:
   - text: >
       I am an undergraduate studying Computer Science and Mathematics at
-      <a href="https://www.purdue.edu" style="text-decoration: none;"><b>Purdue University</b></a> (B.S. expected 2028),
+      <a href="https://www.purdue.edu"><span class="affiliation-start"><img class="affiliation-logo" src="assets/logos/purdue.png" width="300" height="161" alt=""><b>Purdue</b></span> <b>University</b></a> (B.S. expected 2028),
       where I do research on robot learning at the
-      <a href="https://commalab.org/" style="text-decoration: none;"><b>Computational Motion, Manipulation,
-      and Autonomy (CoMMA) Lab</b></a> with
-      <a href="https://commalab.org/members/kingston/" style="text-decoration: none;"><b>Prof. Zachary Kingston</b></a>.
+      <a href="https://commalab.org/"><span class="affiliation-start"><img class="affiliation-logo" src="assets/logos/comma-lab.png" width="240" height="240" alt=""><b>Computational</b></span> <b>Motion, Manipulation,
+      and Autonomy (CoMMA) Lab</b></a>, advised by
+      <b><a href="https://commalab.org/members/kingston/">Prof. Zachary Kingston</a></b> and mentored by <b>Syed Talha Bukhari</b>.
       Before Purdue, I studied at Xiamen University and was on exchange at HKUST.
 
   - label: Goal
@@ -39,12 +39,10 @@ bio:
 
   - label: Research interests
     text: >
-      I am broadly interested in building general-purpose robots through:<br>
-      • <b>Model-based robot learning:</b> Learning models that help robots reason,
-      plan, and act effectively.<br>
-      • <b>Reinforcement learning:</b> Enabling robots to learn useful behaviors
-      through interaction and experience.<br>
-      • <b>Robot hardware and prototyping:</b> Building my own robot prototypes and
-      bringing learning algorithms onto physical systems.<br>
-      Together, these interests reflect my goal of becoming a <b>full-stack roboticist</b>
-      who can work across both learning algorithms and real robot systems.
+      Robot Learning · Reinforcement Learning · World Models · Generative Policies ·
+      Planning &amp; Control · Autonomous Adaptation
+
+  - text: >
+      My long-term vision is to advance autonomous robotic intelligence by bridging
+      robot learning, planning, and control, enabling robots to learn, reason, and
+      act efficiently and adaptively in the physical world.
