@@ -44,10 +44,10 @@ bio:
 
   - label: Goal
     text: >
-      build <mark>general-purpose robots</mark> and ship them into everyone's home.
-      My long-term vision is to advance autonomous robotic intelligence by <mark>bridging
-      robot learning, planning, and control</mark>, enabling robots to learn, reason, and
-      act efficiently and adaptively in the physical world.
+      build <mark>general-purpose robots</mark> and ship them into everyone's home.<br>
+      My long-term vision is to advance <mark>autonomous robotic intelligence</mark> by
+      <mark>bridging robot learning, planning, and control</mark>, enabling robots to
+      learn, reason, and act efficiently and adaptively in the physical world.
 
   - label: Research interests
     text: >
