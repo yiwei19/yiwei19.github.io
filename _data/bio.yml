@@ -31,6 +31,7 @@ links:
 # Each item becomes one paragraph, in order.
 # `label` is optional — it renders bold at the start of the paragraph.
 # Wrap a few key words in <mark>…</mark> to give them the soft purple marker.
+# `style: topics`: purple bold label, each item of the · separated list in dark gray.
 bio:
   - text: >
       I am an undergraduate studying Computer Science and Mathematics at
@@ -50,6 +51,7 @@ bio:
       learn, reason, and act efficiently and adaptively in the physical world.
 
   - label: Research interests
+    style: topics     # purple label; items between · in dark gray
     text: >
-      Robot Learning · Reinforcement Learning · <mark>World Models</mark> · <mark>Generative Policies</mark> ·
+      Robot Learning · Reinforcement Learning · World Models · Generative Policies ·
       Planning &amp; Control · Autonomous Adaptation

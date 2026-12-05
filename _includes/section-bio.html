@@ -3,7 +3,12 @@
   <div class="intro-text">
     <h1>{{ p.name }}{% if p.name_cn %}<span class="cn">{{ p.name_cn }}</span>{% endif %}</h1>
     {% for para in p.bio -%}
+    {%- if para.style == "topics" %}
+    {%- assign items = para.text | split: "·" %}
+    <p class="topics">{% if para.label %}<b>{{ para.label }}:</b> {% endif %}{% for it in items %}{% unless forloop.first %} <span class="dot">·</span> {% endunless %}<span class="topic">{{ it | strip }}</span>{% endfor %}</p>
+    {%- else %}
     <p{% if para.muted %} class="muted"{% endif %}>{% if para.label %}<b>{{ para.label }}:</b> {% endif %}{{ para.text }}</p>
+    {%- endif %}
     {% endfor -%}
   </div>
   {%- if p.photo %}

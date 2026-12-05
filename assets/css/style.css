@@ -105,6 +105,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   padding: 0 1px;
 }
 
+/* research interests: bold purple label, topics in dark slate, dots in light gray */
+.intro .topics b { color: var(--accent); }
+.intro .topics .topic { color: var(--ink-soft); }
+.intro .topics .dot { color: var(--muted); opacity: 0.6; }
+
 /* contact links sit under the photo as a 2x2 grid, each with an icon */
 .intro .contact {
   display: grid; grid-template-columns: auto auto; justify-content: center; gap: 4px 34px;
