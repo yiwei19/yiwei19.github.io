@@ -98,6 +98,13 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .intro .affiliation-logo {
   margin-right: 0.25em; vertical-align: middle;
 }
+/* highlighted key words: a soft purple marker stroke under the text */
+.intro mark {
+  color: inherit; font-weight: 700;
+  background: linear-gradient(transparent 58%, color-mix(in srgb, var(--accent) 22%, transparent) 58%);
+  padding: 0 1px;
+}
+
 /* contact links sit under the photo as a 2x2 grid, each with an icon */
 .intro .contact {
   display: grid; grid-template-columns: auto auto; justify-content: center; gap: 4px 34px;

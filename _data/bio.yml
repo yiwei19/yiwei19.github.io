@@ -30,6 +30,7 @@ links:
 
 # Each item becomes one paragraph, in order.
 # `label` is optional — it renders bold at the start of the paragraph.
+# Wrap a few key words in <mark>…</mark> to give them the soft purple marker.
 bio:
   - text: >
       I am an undergraduate studying Computer Science and Mathematics at
@@ -42,14 +43,13 @@ bio:
       Before Purdue, I studied at Xiamen University and was on exchange at HKUST.
 
   - label: Goal
-    text: build general-purpose robots and ship them into everyone's home.
+    text: >
+      build <mark>general-purpose robots</mark> and ship them into everyone's home.
+      My long-term vision is to advance autonomous robotic intelligence by <mark>bridging
+      robot learning, planning, and control</mark>, enabling robots to learn, reason, and
+      act efficiently and adaptively in the physical world.
 
   - label: Research interests
     text: >
-      Robot Learning · Reinforcement Learning · World Models · Generative Policies ·
+      Robot Learning · Reinforcement Learning · <mark>World Models</mark> · <mark>Generative Policies</mark> ·
       Planning &amp; Control · Autonomous Adaptation
-
-  - text: >
-      My long-term vision is to advance autonomous robotic intelligence by bridging
-      robot learning, planning, and control, enabling robots to learn, reason, and
-      act efficiently and adaptively in the physical world.
