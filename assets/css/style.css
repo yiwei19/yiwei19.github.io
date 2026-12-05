@@ -87,9 +87,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 }
 .intro h1 {
   margin: 0 0 14px;
-  font-size: 32px; font-weight: 400; line-height: 1.2;
+  font-size: 36px; font-weight: 700; line-height: 1.2;
 }
-.intro h1 .cn { font-family: var(--cn); font-weight: 400; color: var(--muted); font-size: 0.7em; letter-spacing: normal; margin-left: 8px; }
+.intro h1 .cn { font-family: var(--cn); color: var(--muted); font-size: 0.7em; letter-spacing: normal; margin-left: 8px; }
 .intro p { margin: 0 0 12px; }
 .intro p.muted { color: var(--muted); }
 .intro p b { font-weight: 700; }
@@ -254,7 +254,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
   .entry .media { max-width: 420px; }
   .cvlist .item.has-logo { grid-template-columns: 48px 1fr; gap: 14px; }
   .cvlist .logo img { max-width: 48px; max-height: 30px; }
-  .post h1, .intro h1 { font-size: 26px; }
+  .post h1 { font-size: 26px; }
+  .intro h1 { font-size: 30px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
