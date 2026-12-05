@@ -34,7 +34,10 @@ links:
     url: https://github.com/yiwei19
 ```
 
-删掉一整条（两行）就是移除那个链接，加一条就是新增。**CV 和 Google Scholar 的两条
+删掉一整条就是移除那个链接，加一条就是新增。
+
+链接显示在照片下面：电脑上是 2×2 排列，手机上是一行。每条可以加 `icon:` 选图标，
+可选 `email`、`github`、`linkedin`、`resume`、`scholar`（图标在 `_includes/icon.html`）。**CV 和 Google Scholar 的两条
 已经写好但被注释掉了** —— 把行首的 `#` 删掉就能启用：
 
 ```yaml

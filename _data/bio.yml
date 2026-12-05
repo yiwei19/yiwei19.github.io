@@ -10,16 +10,22 @@ photo_alt: Yi Wei
 
 # Contact links, left to right. Delete a line to remove that link.
 # Set `file: false` for external URLs; `file: true` means it lives in assets/.
+# `icon` picks the little icon: email, github, linkedin, resume or scholar.
 links:
   - label: Email
+    icon: email
     url: mailto:wei577@purdue.edu
   - label: GitHub
+    icon: github
     url: https://github.com/yiwei19
   - label: LinkedIn
+    icon: linkedin
     url: https://www.linkedin.com/in/yiwei19
   - label: Resume
+    icon: resume
     url: /assets/Yi_Wei_Resume.pdf
   # - label: Google Scholar
+  #   icon: scholar
   #   url: https://scholar.google.com/citations?user=XXXX
 
 # Each item becomes one paragraph, in order.
