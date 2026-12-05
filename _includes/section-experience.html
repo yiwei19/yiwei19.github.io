@@ -12,7 +12,7 @@
           {%- if e.period != blank %}<span class="when">{{ e.period }}</span>{% endif %}
         </div>
         <div class="org">{{ e.org }}{% if e.location != blank %} · {{ e.location }}{% endif %}</div>
-        {%- if e.detail != blank %}<p class="detail">{{ e.detail }}</p>{% endif %}
+        {%- if e.detail and e.detail != empty %}<p class="detail">{{ e.detail }}</p>{% endif %}
         </div>
       </div>
       {%- endfor %}
