@@ -96,7 +96,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .intro p a b { color: var(--accent); }
 .intro .affiliation-start { white-space: nowrap; }
 .intro .affiliation-logo {
-  margin-right: 0.25em; vertical-align: 0.04em;
+  margin-right: 0.25em; vertical-align: middle;
 }
 .intro .contact { margin-top: 16px; }
 .intro .contact .sep { color: var(--muted); margin: 0 2px; }

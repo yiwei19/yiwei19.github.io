@@ -27,11 +27,12 @@ links:
 bio:
   - text: >
       I am an undergraduate studying Computer Science and Mathematics at
-      <a href="https://www.purdue.edu"><span class="affiliation-start"><img class="affiliation-logo" src="assets/logos/purdue.png" width="15" height="8" alt=""><b>Purdue</b></span> <b>University</b></a> (B.S. expected 2028),
+      <a href="https://www.purdue.edu"><span class="affiliation-start"><img class="affiliation-logo" src="assets/logos/purdue.png" width="60" height="32" alt=""><b>Purdue</b></span> <b>University</b></a> (B.S. expected 2028),
       where I do research on robot learning at the
-      <a href="https://commalab.org/"><span class="affiliation-start"><img class="affiliation-logo" src="assets/logos/comma-lab.png" width="8" height="8" alt=""><b>Computational</b></span> <b>Motion, Manipulation,
+      <a href="https://commalab.org/"><span class="affiliation-start"><img class="affiliation-logo" src="assets/logos/comma-lab.png" width="32" height="32" alt=""><b>Computational</b></span> <b>Motion, Manipulation,
       and Autonomy (CoMMA) Lab</b></a>, advised by
-      <b><a href="https://commalab.org/members/kingston/">Prof. Zachary Kingston</a></b> and mentored by <b>Syed Talha Bukhari</b>.
+      <a href="https://commalab.org/members/kingston/"><b>Prof. Zachary Kingston</b></a> and mentored by
+      <a href="https://stalhabukhari.github.io/"><b>S. Talha Bukhari</b></a>.
       Before Purdue, I studied at Xiamen University and was on exchange at HKUST.
 
   - label: Goal
