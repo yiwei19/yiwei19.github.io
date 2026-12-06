@@ -110,10 +110,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .intro .topics .topic { color: var(--ink-soft); }
 .intro .topics .dot { color: var(--muted); opacity: 0.6; }
 
-/* contact links sit under the photo as a 2x2 grid, each with an icon */
+/* contact links sit under the photo, one per line, each with an icon */
 .intro .contact {
-  display: grid; grid-template-columns: auto auto; justify-content: center; gap: 4px 34px;
-  margin: 12px 0 0; white-space: nowrap;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 4px;
+  margin: 14px 0 0; padding-left: 4px; white-space: nowrap;
 }
 .intro .contact a { display: inline-flex; align-items: center; gap: 7px; }
 .intro .contact .icon { width: 1em; height: 1em; flex: none; }
@@ -266,7 +266,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 @media (max-width: 720px) {
   .intro { grid-template-columns: 1fr; gap: 16px; }
   .intro .portrait img { width: 160px; margin: 0 auto; }
-  .intro .contact { display: flex; justify-content: center; gap: 16px; }
+  .intro .contact { display: grid; grid-template-columns: auto auto; justify-content: center; gap: 6px 28px; padding-left: 0; }
   .intro h1 { text-align: center; }
   .entry { grid-template-columns: 1fr; gap: 14px; }
   .entry .media { max-width: 420px; }
